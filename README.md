@@ -55,7 +55,7 @@ I'm the lead developer of [RE//BREAK](https://xdan.cc/rebreak), and a Computer S
 
 #### 🖥️ specs
 
-| Part | 🖥️ **PC** | 💻 **Laptop** | 🍎 **MacBook** |
+| Part | 🖥️ **PC** | 💻 **Laptop** |  **MacBook** |
 |------|-----------|---------------|----------------|
 | 💼 Model | Custom Build | HP Victus 15 | MacBook Pro 2019
 | 🖧 Motherboard | ASUS ROG STRIX B550-F GAMING WI-FI |  |  |
