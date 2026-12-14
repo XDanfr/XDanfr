@@ -1,5 +1,7 @@
 <div align="center">
 <img src="./github-banner.png" alt="XDan" width="100%">
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=XDanfr&theme=0)](https://git-wrapped.com/profiles/XDanfr)
   
 💚 **Sponsors**
 
